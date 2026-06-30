@@ -1,0 +1,6 @@
+# Wokwi will install these automatically. You can also add them
+# manually in Wokwi's "Library Manager" tab (the books icon).
+DHT sensor library
+Adafruit Unified Sensor
+Adafruit SSD1306
+Adafruit GFX Library
